@@ -26,7 +26,14 @@ const description = (() => {
 })()
 
 const schedule = (() => {
-  const hours = "Sunday: 8am - 8pm Monday: 6am - 6pm Tuesday: 6am - 6pm Wednesday: 6am - 6pm Thursday: 6am - 10pm Friday: 6am - 10pm Saturday: 8am - 10pm"
+  const hours = `
+  Sunday: 8am - 8pm
+  Monday: 6am - 6pm
+  Tuesday: 6am - 6pm
+  Wednesday: 6am - 6pm
+  Thursday: 6am - 10pm
+  Friday: 6am - 10pm
+  Saturday: 8am - 10pm`
   const header = document.createElement("h1")
   const text = document.createElement("p")
   const container = document.createElement("div")
