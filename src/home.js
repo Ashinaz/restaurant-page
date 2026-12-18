@@ -1,4 +1,8 @@
-export default loadContent
+export default function loadContent() {
+  contentContainer.appendChild(title.container)
+  contentContainer.appendChild(description.container)
+  contentContainer.appendChild(schedule.container)
+}
 
 const contentContainer = document.querySelector("#content")
 
@@ -47,9 +51,3 @@ const schedule = (() => {
   return {container}
 }
 )()
-
-function loadContent() {
-  contentContainer.appendChild(title.container)
-  contentContainer.appendChild(description.container)
-  contentContainer.appendChild(schedule.container)
-}
