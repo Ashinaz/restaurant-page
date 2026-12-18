@@ -7,4 +7,5 @@ const contentContainer = document.querySelector("#content")
 const menu = (() => {
   const text = document.createElement("h1")
   const container = document.createElement("div")
+  text.textContent = "Menu"
 })()
