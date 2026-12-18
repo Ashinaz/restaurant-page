@@ -8,3 +8,7 @@ const title = (() => {
   
   return {titleContainer}
 })()
+
+function loadContent() {
+  contentContainer.appendChild(title.titleContainer)
+}
