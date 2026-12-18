@@ -56,4 +56,6 @@ const location = (() => {
   const header = document.createElement("h2")
   const text = document.createElement("p")
   const container = document.createElement("div")
+  header.textContent = "location"
+  text.textContent = "742 Evergreen Terrace, Springfield"
 })()
