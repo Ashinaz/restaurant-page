@@ -1,5 +1,6 @@
 import "./styles.css"
 import loadHome from "./home.js"
+import loadMenu from "./menu.js"
 
 (() => {
   const homeBtn = document.querySelector("#home")
@@ -13,6 +14,7 @@ import loadHome from "./home.js"
 
   menuBtn.addEventListener("click", (e) => {
     e.target.disabled = true
+    loadMenu()
   })
 
   aboutBtn.addEventListener("click", (e) => {

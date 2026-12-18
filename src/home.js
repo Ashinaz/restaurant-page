@@ -4,13 +4,9 @@ export default function loadContent() {
   contentContainer.appendChild(description.container)
   contentContainer.appendChild(schedule.container)
   contentContainer.appendChild(location.container)
-  menuBtn.disable = false
-  aboutBtn.disable = false
 }
 
 const contentContainer = document.querySelector("#content")
-const menuBtn = document.querySelector("#menu")
-const aboutBtn = document.querySelector("#about")
 
 const title = (() => {
   const container = document.createElement("div")
