@@ -11,5 +11,13 @@ import loadHome from "./home.js"
     loadHome()
   })
 
+  menuBtn.addEventListener("click", (e) => {
+    e.target.disabled = true
+  })
+
+  aboutBtn.addEventListener("click", (e) => {
+    e.target.disabled = true
+  })
+
   loadHome()
 })()
