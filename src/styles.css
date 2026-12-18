@@ -84,3 +84,8 @@ header > nav > button {
   margin: 10px;
   border-radius: 5px;
 }
+
+.titleContainer{
+  color: var(--yellow);
+  background-color: var(--brown);
+}
