@@ -7,6 +7,7 @@ const title = (() => {
   const titleText = document.createElement("h1")
   titleText.textContent = "Homer's Homeraunt"
   titleContainer.appendChild(titleText)
+  titleContainer.classList.toggle("titleContainer")
   
   return {titleContainer}
 })()
