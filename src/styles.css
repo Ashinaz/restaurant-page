@@ -59,10 +59,15 @@ body{
   align-items: center;
 }
 
+header{
+  margin: 10px;
+}
+
 header > nav > button {
   background-color: var(--blue);
   outline: none;
   border: 1px solid var(--yellow);
   border-radius: 8px;
   padding: 7px 20px 7px 20px;
+  margin: 10px;
 }
