@@ -49,6 +49,7 @@ h1, h2, h3, h4, h5, h6 {
   --white:  #FFFFFF;
   --blue: #70D1FE;
   --gray: #424F46;
+  font-family: "Roboto", sans-serif;
 }
 
 body{
