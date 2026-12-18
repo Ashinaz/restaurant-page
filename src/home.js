@@ -2,6 +2,7 @@ export default function loadContent() {
   contentContainer.appendChild(title.container)
   contentContainer.appendChild(description.container)
   contentContainer.appendChild(schedule.container)
+  contentContainer.appendChild(location.container)
 }
 
 const contentContainer = document.querySelector("#content")
