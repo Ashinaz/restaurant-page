@@ -7,6 +7,8 @@ export default function loadContent() {
 }
 
 const contentContainer = document.querySelector("#content")
+const menuBtn = document.querySelector("#menu")
+const aboutBtn = document.querySelector("#about")
 
 const title = (() => {
   const container = document.createElement("div")
