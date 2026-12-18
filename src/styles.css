@@ -40,3 +40,11 @@ h1, h2, h3, h4, h5, h6 {
 #root, #__next {
   isolation: isolate;
 }
+
+:root{
+  --yellow: #FED90F;
+  --brown: #D1B271;
+  --white:  #FFFFFF;
+  --blue: #70D1FE;
+  --gray: #424F46;
+}
