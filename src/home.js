@@ -23,4 +23,5 @@ const description = (() => {
 
 function loadContent() {
   contentContainer.appendChild(title.container)
+  contentContainer.appendChild(description.container)
 }
