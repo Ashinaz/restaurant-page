@@ -20,6 +20,7 @@
   "homepage": "https://github.com/Ashinaz/restaurant-page#readme",
   "devDependencies": {
     "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.3"
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1"
   }
 }
