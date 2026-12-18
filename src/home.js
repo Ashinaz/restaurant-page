@@ -59,4 +59,9 @@ const location = (() => {
   header.textContent = "location"
   text.textContent = "742 Evergreen Terrace, Springfield"
   container.classList.toggle("location")
+
+  container.appendChild(header)
+  container.appendChild(text)
+
+  return {container}
 })()
