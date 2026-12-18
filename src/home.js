@@ -16,7 +16,9 @@ const description = (() => {
   const container = document.createElement("div")
   const text = document.createElement("p")
   text.textContent = "This is placeholder text for a made up restaurant of a character from simpsons named 'homer'"
+  container.appendChild(text)
 
+  return {container}
 })()
 
 function loadContent() {
