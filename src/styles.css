@@ -89,21 +89,7 @@ header > nav > button {
   align-items: center;
 }
 
-.titleContainer{
-  background-color: var(--blue);
-  border-radius: 8px;
-  margin: 10px;
-  padding: 20px;
-}
-
-.description{
-  background-color: var(--blue);
-  border-radius: 8px;
-  margin: 10px;
-  padding: 20px;
-}
-
-.hours{
+#content > div{
   background-color: var(--blue);
   border-radius: 8px;
   margin: 10px;
