@@ -1,4 +1,5 @@
 export default function loadContent() {
+  contentContainer.textContent = ""
   contentContainer.appendChild(title.container)
   contentContainer.appendChild(description.container)
   contentContainer.appendChild(schedule.container)
