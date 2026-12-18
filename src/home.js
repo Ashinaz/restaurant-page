@@ -12,6 +12,11 @@ const title = (() => {
   return {container}
 })()
 
+const description = (() => {
+  const container = document.createElement("div")
+  const text = document.createElement("p")
+})()
+
 function loadContent() {
   contentContainer.appendChild(title.container)
 }
