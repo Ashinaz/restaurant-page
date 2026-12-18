@@ -1,3 +1,5 @@
+export default loadContent
+
 const contentContainer = document.querySelector("#content")
 
 const title = (() => {
