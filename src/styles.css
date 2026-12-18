@@ -82,4 +82,5 @@ header > nav > button {
   width: 80vw;
   height: 100vh;
   margin: 10px;
+  border-radius: 5px;
 }
