@@ -61,12 +61,17 @@ body{
 
 header{
   margin: 10px;
+  background-color: var(--brown);
+  border-radius: 10px;
+  width: 80vw;
+  display: flex;
+  justify-content: center;
 }
 
 header > nav > button {
   background-color: var(--blue);
   outline: none;
-  border: 1px solid var(--yellow);
+  border: 1px solid white;
   border-radius: 8px;
   padding: 7px 20px 7px 20px;
   margin: 10px;
