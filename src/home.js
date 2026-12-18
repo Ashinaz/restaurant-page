@@ -11,7 +11,7 @@ const title = (() => {
   const text = document.createElement("h1")
   text.textContent = "Homer's Homeraunt"
   container.appendChild(text)
-  container.classList.toggle("titleContainer")
+  container.classList.toggle("title")
   
   return {container}
 })()
@@ -58,4 +58,5 @@ const location = (() => {
   const container = document.createElement("div")
   header.textContent = "location"
   text.textContent = "742 Evergreen Terrace, Springfield"
+  container.classList.toggle("location")
 })()
