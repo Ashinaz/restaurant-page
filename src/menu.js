@@ -8,7 +8,7 @@ const contentContainer = document.querySelector("#content")
 const title = (() => {
   const text = document.createElement("h1")
   const container = document.createElement("div")
-  text.textContent = "Menu"
+  text.textContent = "Krusty Burger Menu"
   
   container.appendChild(text)
   
