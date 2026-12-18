@@ -43,4 +43,5 @@ const schedule = (() => {
 function loadContent() {
   contentContainer.appendChild(title.container)
   contentContainer.appendChild(description.container)
+  contentContainer.appendChild(schedule.container)
 }
