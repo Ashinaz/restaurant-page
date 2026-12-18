@@ -15,8 +15,11 @@ const title = (() => {
 const description = (() => {
   const container = document.createElement("div")
   const text = document.createElement("p")
+  const headerText = document.createElement("h2")
   text.textContent = "This is placeholder text for a made up restaurant of a character from simpsons named 'homer'"
+  headerText.textContent = "The Home"
   container.appendChild(text)
+  container.appendChild(headerText)
   container.classList.toggle("description")
 
   return {container}
