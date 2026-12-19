@@ -61,4 +61,11 @@ const burger = (() => {
     otherMenu.appendChild(li)
   }
 
+  container.appendChild(header)
+  container.appendChild(beefHeader)
+  container.appendChild(beefMenu)
+  container.appendChild(otherHeader)
+  container.appendChild(otherMenu)
+
+  return { container }
 })()
