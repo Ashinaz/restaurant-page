@@ -49,4 +49,10 @@ const burger = (() => {
   beefHeader.textContent = "Beef Burgers"
   otherHeader.textContent = "Other Burgers"
 
+  for (let burger of beefBurgers) {
+    const li = document.createElement("li")
+    li.textContent = burger
+    beefMenu.appendChild(li)
+  }
+
 })()
