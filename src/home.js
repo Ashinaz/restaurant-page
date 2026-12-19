@@ -47,6 +47,12 @@ const schedule = (() => {
   header.textContent = "hours"
   container.classList.toggle("hours")
 
+  for (let hour of hours) {
+    const li = document.createElement("li")
+    li.textContent = hour
+    text.appendChild(li)
+  }
+
   container.appendChild(header)
   container.appendChild(text)
 
