@@ -16,6 +16,15 @@ const title = (() => {
 })()
 
 const burger = (() => {
+  const beefBurgers = [
+    "Krusty Burger",
+    "Double Krusty Burger",
+    "Triple Krusty Burger",
+    "Krusty Cheese Burger",
+    "Deep Fried Krusty Burger",
+    "Double Double Double Double",
+    "Triple Double Burger",
+  ]
   const container = document.querySelector("div")
   const header = document.querySelector("h2")
   const beefHeader = document.querySelector("h3")
@@ -26,4 +35,5 @@ const burger = (() => {
   header.textContent = "Burgers"
   beefHeader.textContent = "Beef Burgers"
   otherHeader.textContent = "Other Burgers"
+
 })()
