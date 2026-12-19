@@ -1,6 +1,7 @@
 export default function loadContent() {
   contentContainer.textContent = ""
   contentContainer.appendChild(title.container)
+  contentContainer.appendChild(burger.container)
 }
 
 const contentContainer = document.querySelector("#content")
