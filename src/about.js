@@ -1,5 +1,6 @@
 export default function loadContent() {
-  contentContainer.textContent = ""  
+  contentContainer.textContent = ""
+  contentContainer.appendChild(history.container)
 }
 
 const contentContainer = document.querySelector("#content")
