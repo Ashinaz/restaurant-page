@@ -22,4 +22,8 @@ const burger = (() => {
   const otherHeader = document.querySelector("h3")
   const beefMenu = document.querySelector("p")
   const otherMenu = document.querySelector("p")
+
+  header.textContent = "Burgers"
+  beefHeader.textContent = "Beef Burgers"
+  otherHeader.textContent = "Other Burgers"
 })()
