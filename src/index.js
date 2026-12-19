@@ -1,6 +1,7 @@
 import "./styles.css"
 import loadHome from "./home.js"
 import loadMenu from "./menu.js"
+import loadAbout from "./about.js"
 
 (() => {
   const homeBtn = document.querySelector("#home")
@@ -25,6 +26,7 @@ import loadMenu from "./menu.js"
     e.target.disabled = true
     homeBtn.disabled = false
     menuBtn.disabled = false
+    loadAbout()
   })
 
   homeBtn.disabled = true
