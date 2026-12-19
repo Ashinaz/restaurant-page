@@ -42,10 +42,9 @@ const schedule = (() => {
     "Saturday: 8am - 10pm",
 ]
   const header = document.createElement("h2")
-  const text = document.createElement("p")
+  const text = document.createElement("ul")
   const container = document.createElement("div")
   header.textContent = "hours"
-  text.textContent = hours
   container.classList.toggle("hours")
 
   container.appendChild(header)
