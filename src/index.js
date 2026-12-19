@@ -27,5 +27,6 @@ import loadMenu from "./menu.js"
     menuBtn.disabled = false
   })
 
+  homeBtn.disabled = true
   loadHome()
 })()
