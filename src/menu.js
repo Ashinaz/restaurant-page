@@ -42,10 +42,8 @@ const burger = (() => {
   const header = document.createElement("h2")
   const beefHeader = document.createElement("h3")
   const otherHeader = document.createElement("h3")
-  const beefMenu = document.createElement("p")
-  const otherMenu = document.createElement("p")
-  const ulBeefMenu = document.createElement("ul")
-  const ulOtherMenu = document.createElement("ul")
+  const beefMenu = document.createElement("ul")
+  const otherMenu = document.createElement("ul")
 
   header.textContent = "Burgers"
   beefHeader.textContent = "Beef Burgers"
