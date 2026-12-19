@@ -14,3 +14,12 @@ const title = (() => {
   
   return { container }
 })()
+
+const burger = (() => {
+  const container = document.querySelector("div")
+  const header = document.querySelector("h2")
+  const beefHeader = document.querySelector("h3")
+  const otherHeader = document.querySelector("h3")
+  const beefMenu = document.querySelector("p")
+  const otherMenu = document.querySelector("p")
+})()
