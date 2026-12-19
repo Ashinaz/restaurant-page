@@ -16,4 +16,9 @@ const history = (() => {
   text.textContent = historyText
   header.textContent = "History"
 
+  container.appendChild(header)
+  container.appendChild(text)
+
+  return { container }
+
 })()
