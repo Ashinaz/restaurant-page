@@ -25,6 +25,19 @@ const burger = (() => {
     "Double Double Double Double",
     "Triple Double Burger",
   ]
+  const otherBurgers = [
+    "Krusty Pork Sandwich",
+    "Krusty Bacon Cheese Burger",
+    "Donut Burger",
+    "Krusty Ground Sausage Burger",
+    "Fish Sandwich",
+    "Meat-Flavoured Sandwich",
+    "The Clogger",
+    "LGBTQBLT",
+    "Whatchamacarcass",
+    "Whatchamachicken",
+    "The Python Buster",
+  ]
   const container = document.querySelector("div")
   const header = document.querySelector("h2")
   const beefHeader = document.querySelector("h3")
