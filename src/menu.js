@@ -55,4 +55,10 @@ const burger = (() => {
     beefMenu.appendChild(li)
   }
 
+  for (let burger of otherBurgers) {
+    const li = document.createElement("li")
+    li.textContent = burger
+    otherMenu.appendChild(li)
+  }
+
 })()
